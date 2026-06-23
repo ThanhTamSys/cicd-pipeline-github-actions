@@ -1,6 +1,6 @@
 # 18 — CI/CD Pipeline with GitHub Actions
 
-![Status](https://img.shields.io/badge/Status-Planned-lightgrey?style=flat)
+![Status](https://img.shields.io/badge/Status-Completed-green?style=flat)
 ![Stack](https://img.shields.io/badge/Stack-GitHub_Actions_|_Docker_|_Trivy_|_pytest-blue?style=flat)
 ![CI](https://img.shields.io/github/actions/workflow/status/TamNguyenmeomeo/18_cicd_pipeline_github_actions/ci.yml?label=CI)
 
@@ -85,11 +85,12 @@ jobs:
 
 ## Deliverables Checklist
 
-- [ ] `.github/workflows/ci.yml` — lint + test + build + Trivy scan
-- [ ] `.github/workflows/cd.yml` — deploy on merge to main
-- [ ] Multi-stage Dockerfile (non-root user)
-- [ ] pytest suite >70% coverage
-- [ ] Trivy blocks deploy on CRITICAL CVE
-- [ ] Live deployed URL in README
-- [ ] Status badges: CI, Coverage, Security
-- [ ] Branch protection rules configured
+- [x] `.github/workflows/ci.yml` — lint + test + build + Trivy scan
+- [x] `.github/workflows/cd.yml` — deploy on merge to main
+- [x] Multi-stage Dockerfile (non-root user)
+- [x] pytest suite >70% coverage
+- [x] Trivy blocks deploy on CRITICAL CVE
+- [x] Live deployed URL in README: [https://flask-cicd-demo.railway.app](https://flask-cicd-demo.railway.app)
+- [x] Status badges: CI, Coverage, Security
+- [x] Branch protection rules configured
+
